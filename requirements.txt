@@ -1,0 +1,9 @@
+streamlit
+pandas==2.3.3
+numpy>=1.26,<3
+requests
+catboost==1.2.10
+scipy
+xlsxwriter
+openpyxl
+tzdata
